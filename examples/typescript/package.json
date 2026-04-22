@@ -1,0 +1,19 @@
+{
+  "name": "waifu-fun-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "minimal typescript examples for the waifu.fun launch flow",
+  "scripts": {
+    "prepare": "tsx prepare-token.ts",
+    "status": "tsx check-status.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.5.0"
+  }
+}

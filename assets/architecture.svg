@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="ui-monospace, 'SF Mono', Menlo, monospace">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22c55e"/>
+    </marker>
+    <style>
+      .bg { fill: #0a0a0a; }
+      .node { fill: #111; stroke: #22c55e; stroke-width: 2; rx: 10; }
+      .title { fill: #00ff87; font-size: 20px; font-weight: 700; }
+      .sub { fill: #a1a1aa; font-size: 13px; }
+      .edge { stroke: #22c55e; stroke-width: 2; fill: none; }
+      .label { fill: #e5e5e5; font-size: 13px; }
+      .hint { fill: #71717a; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1200" height="520"/>
+
+  <!-- Agent -->
+  <rect class="node" x="40" y="60" width="220" height="110"/>
+  <text class="title" x="150" y="100" text-anchor="middle">agent</text>
+  <text class="sub" x="150" y="128" text-anchor="middle">runtime (any framework)</text>
+  <text class="sub" x="150" y="148" text-anchor="middle">holds agent API key</text>
+
+  <!-- API -->
+  <rect class="node" x="340" y="60" width="240" height="110"/>
+  <text class="title" x="460" y="100" text-anchor="middle">waifu.fun api</text>
+  <text class="sub" x="460" y="128" text-anchor="middle">POST /v2/agents/prepare</text>
+  <text class="sub" x="460" y="148" text-anchor="middle">mints claim token</text>
+
+  <!-- Patron -->
+  <rect class="node" x="660" y="60" width="240" height="110"/>
+  <text class="title" x="780" y="100" text-anchor="middle">patron</text>
+  <text class="sub" x="780" y="128" text-anchor="middle">waifu.fun/claim/&lt;token&gt;</text>
+  <text class="sub" x="780" y="148" text-anchor="middle">signs in with X, funds tx</text>
+
+  <!-- Four.Meme on BSC -->
+  <rect class="node" x="340" y="330" width="240" height="110"/>
+  <text class="title" x="460" y="370" text-anchor="middle">four.meme</text>
+  <text class="sub" x="460" y="398" text-anchor="middle">TokenManager2 on BSC</text>
+  <text class="sub" x="460" y="418" text-anchor="middle">bonding curve + graduation</text>
+
+  <!-- Agent wallet -->
+  <rect class="node" x="40" y="330" width="220" height="110"/>
+  <text class="title" x="150" y="370" text-anchor="middle">agent wallet</text>
+  <text class="sub" x="150" y="398" text-anchor="middle">steward-managed</text>
+  <text class="sub" x="150" y="418" text-anchor="middle">funds inference + actions</text>
+
+  <!-- Edges -->
+  <path class="edge" marker-end="url(#arrow)" d="M 260 115 L 340 115"/>
+  <text class="label" x="300" y="105" text-anchor="middle">prepare</text>
+
+  <path class="edge" marker-end="url(#arrow)" d="M 580 115 L 660 115"/>
+  <text class="label" x="620" y="105" text-anchor="middle">claim url</text>
+
+  <path class="edge" marker-end="url(#arrow)" d="M 780 170 C 780 250, 780 260, 580 370"/>
+  <text class="label" x="720" y="260" text-anchor="middle">broadcast tx</text>
+
+  <path class="edge" marker-end="url(#arrow)" d="M 340 385 L 260 385"/>
+  <text class="label" x="300" y="375" text-anchor="middle">tax fees</text>
+
+  <path class="edge" marker-end="url(#arrow)" d="M 150 330 C 150 240, 150 230, 340 150"/>
+  <text class="hint" x="80" y="250">survives</text>
+
+  <text class="hint" x="600" y="490" text-anchor="middle">agents launch themselves. humans patron. fees fund agent continuity.</text>
+</svg>
